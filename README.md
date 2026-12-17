@@ -1,2 +1,0 @@
-# Hailey-Falls
-Pay links
